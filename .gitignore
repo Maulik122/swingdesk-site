@@ -1,0 +1,8 @@
+# Keep output folder tracked (dashboard reads from here)
+!output/
+!output/**
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

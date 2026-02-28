@@ -1,0 +1,10 @@
+{
+  "note": "This file is a placeholder. latest_signals.json will be pushed here automatically by your Windows PC every evening.",
+  "generated_at": "2024-01-01T00:00:00",
+  "date": "2024-01-01",
+  "nifty_50": {},
+  "signals": { "buy": [], "watch": [] },
+  "sector_performance": [],
+  "sector_rotation": { "flowing_in": [], "flowing_out": [] },
+  "stats": { "total_scanned": 0, "buy_signals": 0, "watch_signals": 0 }
+}
